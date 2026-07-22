@@ -1,0 +1,19 @@
+# 依赖与构建
+node_modules/
+dist/
+# 密钥（.env.example 留作模板）
+.env
+# Python
+__pycache__/
+*.pyc
+# 本地用户数据（运行时自建）
+backend/museum.db
+# 素材候选库与工作截图（体积大、可再生，不入库）
+.art_candidates/
+.shots/
+.agent_state/
+*.log
+.superpowers/
+.playwright-cli/
+.pytest_cache/
+.venv/
